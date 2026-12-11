@@ -105,18 +105,27 @@
       </script>
       <p class="collapse-head" id="recons-head">在小韻字頭上懸停鼠標或點擊可查看其音韻地位、<a href="https://phesoca.com/tupa/">切韻拼音</a>（斜體顯示）、擬音（正體顯示），小韻在《廣韻》和<abbr data-title="宋濂跋唐寫本王仁昫《刊謬補缺切韻》，現藏於北京故宮博物院，通稱《王三》，也稱宋跋本、全王本、故宮本">《王三》</abbr>中的序號、反切、韻典網鏈接及轄字。擬音方案選擇<span class="colon">：</span><span class="button" onclick="collapse('recons')"></span></p>
       <div class="collapse" id="recons">
-        <div><input type="radio" name="recons" id="untJ" autocomplete="off" onclick="localStorage.setItem('recons', 'untJ')"><label for="untJ">unt. 2020[2024]. 切韻擬音<hanla></hanla>J.（<a href="https://phesoca.com/aws/337/">說明</a>）</label></div>
-        <div><input type="radio" name="recons" id="untL" autocomplete="off" onclick="localStorage.setItem('recons', 'untL')"><label for="untL">unt. 2022[2024]. 切韻擬音<hanla></hanla>L.（<a href="https://phesoca.com/aws/337/">說明</a>）<span style="color: var(--text-secondary)">★ 首選</span></label></div>
-        <div><input type="radio" name="recons" id="unt0" autocomplete="off" onclick="localStorage.setItem('recons', 'unt0')"><label for="unt0">unt. 2023. 切韻通俗擬音.（<a href="https://phesoca.com/aws/337/">說明</a>）</label></div>
-        <div><input type="radio" name="recons" id="pan2000" autocomplete="off" onclick="localStorage.setItem('recons', 'pan')"><label for="pan2000">潘悟雲. 2000. 漢語歷史音韻學. 上海: 上海教育出版社.</label></div>
-        <div><input type="radio" name="recons" id="pan2013" autocomplete="off" onclick="localStorage.setItem('recons', 'pan')"><label for="pan2013">潘悟雲 & 张洪明. 2013. 漢語中古音. 語言研究 33(2), 1–7.</label></div>
-        <div><input type="radio" name="recons" id="pan2023" autocomplete="off" onclick="localStorage.setItem('recons', 'pan')"><label for="pan2023">潘悟雲. 2023. 漢語古音手冊. 上海: 中西書局.</label></div>
+        <h3>王天恆擬音</h3>
+        <div>出自<hanla></hanla>Wang, Tianheng & Xun Gong. 2026. Reconstructing pharyngealized vowels for <cite>Qieyun</cite> Division II in Middle Chinese. <cite>Diachronica</cite> 43(4). 505–553. doi: <a href="https://doi.org/10.1075/dia.25018.wanunt">10.1075/dia.25018.wanunt</a></div>
+        <div><input type="radio" name="recons" id="unt2026rtr" autocomplete="off" onclick="localStorage.setItem('recons', 'unt2026rtr')"><label for="unt2026rtr">RTR<hanla></hanla>方案<span style="color: var(--text-secondary); margin-left: 0.5em;">★ 首選</span></label></div>
+        <div><input type="radio" name="recons" id="unt2026atr" autocomplete="off" onclick="localStorage.setItem('recons', 'unt2026atr')"><label for="unt2026atr">ATR<hanla></hanla>方案</div>
+        <h3>潘悟雲擬音</h3>
+        <div><input type="radio" name="recons" id="pan2023" autocomplete="off" onclick="localStorage.setItem('recons', 'pan2023')"><label for="pan2023">潘悟雲. 2023. 漢語古音手冊. 上海: 中西書局.</label></div>
+        <div><input type="radio" name="recons" id="pan2013" autocomplete="off" onclick="localStorage.setItem('recons', 'pan2013')"><label for="pan2013">潘悟雲 & 张洪明. 2013. 漢語中古音. 語言研究 33(2). 1–7.</label></div>
+        <div><input type="radio" name="recons" id="pan2000" autocomplete="off" onclick="localStorage.setItem('recons', 'pan2000')"><label for="pan2000">潘悟雲. 2000. 漢語歷史音韻學. 上海: 上海教育出版社.</label></div>
       </div>
       <script>initializeRecons();</script>
       <div id="start-of-tables"></div>
       <div id="end-of-tables"></div>
       <script>initializeTables();</script>
       <h2 id="history">版本歷史<a class="back" onclick="scrollToId('toc')"></a></h2>
+      <p id="history-2026-head" class="collapse-head">2026<hanla></hanla>年<span class="colon">：</span><span class="button" onclick="collapse('history-2026')"></span></p>
+      <div id="history-2026" class="collapse history">
+        <p>2026.12.11</p>
+        <ul>
+          <li>更新<hanla></hanla>unt<hanla></hanla>擬音</li>
+        </ul>
+      </div>
       <p id="history-2024-head" class="collapse-head">2024<hanla></hanla>年<span class="colon">：</span><span class="button" onclick="collapse('history-2024')"></span></p>
       <div id="history-2024" class="collapse history">
         <p>2024.12.29</p>

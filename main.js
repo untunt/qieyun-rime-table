@@ -74,7 +74,7 @@ function initializeBookSources() {
   setBookSources();
 }
 function initializeRecons() {
-  let e = document.getElementById(localStorage.getItem('recons')) || document.getElementById('untL');
+  let e = document.getElementById(localStorage.getItem('recons')) || document.getElementById('unt2026rtr');
   e.checked = true;
 }
 
@@ -82,18 +82,16 @@ function initializeRecons() {
 const derivers = {};
 const recon2schema = {
   'tupa': 'tupa',
-  'untJ': 'unt',
-  'untL': 'unt',
-  'unt0': 'unt',
+  'unt2026rtr': 'unt',
+  'unt2026atr': 'unt',
   'pan2000': 'panwuyun',
   'pan2013': 'panwuyun',
   'pan2023': 'panwuyun',
 };
 const recon2parameters = {
   'tupa': {},
-  'untJ': { 版本: '2020：切韻擬音 J', 後低元音: 'a', 聲調記號: '\u0301\u0300', 鈍C介音: '開ɣ 唇ʋ 合ɣw' },
-  'untL': { 版本: '2022：切韻擬音 L', 後低元音: 'a', 聲調記號: '\u0301\u0300', 鈍C介音: '開∅ 合w' },
-  'unt0': { 版本: '2023：切韻通俗擬音', 後低元音: '歌陽唐ɑ 其他a', 聲調記號: '\u0301\u0300', 鈍C介音: '開ɨ 唇低ɨ 唇非低ʉ 合ʉ', 見組非三等簡寫作軟腭音: true },
+  'unt2026rtr': { RTR: true, 字母有降部時的RTR: '̙', ATR: false, 介音與元音同部位時省略: true, 三C介音: 'ɰ', 見組非三等寫小舌音: true, 支韻: 'e', 微韻合口: 'uj', 聲調記號: ',\u0301,\u0300,', 音韻地位正則化: true },
+  'unt2026atr': { RTR: false, 字母有降部時的RTR: '̙', ATR: true, 介音與元音同部位時省略: true, 三C介音: 'ɰ', 見組非三等寫小舌音: false, 支韻: 'e', 微韻合口: 'uj', 聲調記號: ',\u0301,\u0300,', 音韻地位正則化: true },
   'pan2000': { 版本: '2000：漢語歷史音韻學', 非前三等介音: 'i', 聲調記號: '五度符號', 送氣記號: 'ʰ', 支韻: 'iɛ', 虞韻: 'iʊ' },
   'pan2013': { 版本: '2013：漢語中古音', 非前三等介音: 'i', 聲調記號: '五度符號' },
   'pan2023': { 版本: '2023：漢語古音手冊', 非前三等介音: 'i', 聲調記號: '五度符號' },

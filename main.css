@@ -99,6 +99,11 @@ h2 {
   margin-top: 3em;
   margin-bottom: 0.83em;
 }
+h3 {
+  font-size: 1em;
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
 .author-info {
   text-align: center;
   margin-bottom: 3em;
@@ -366,10 +371,10 @@ abbr:hover::before {
   overflow: hidden;
   transition: max-height .4s;
 }
-.collapse > div:first-of-type {
+.collapse > :first-child {
   margin-top: 0.75em;
 }
-.collapse > div:not(:last-of-type) {
+.collapse > div:not(:last-child) {
   margin-bottom: 0.15em;
 }
 .icon {
@@ -406,12 +411,12 @@ abbr:hover::before {
   display: flex;
 }
 #legend .icon {
-  margin-left: 0.5em;
+  margin-left: 1em;
   margin-right: 0.5em;
   height: 1.33em;
 }
 #legend .legality {
-  width: 5em;
+  width: 4.5em;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -427,7 +432,10 @@ select {
   height: 1.75em;
   margin: -1em 0;
 }
-#recons div,
+#recons h3,
+#recons div {
+  margin-left: 1em;
+}
 #recons div label {
   margin-left: 0.5em;
 }
